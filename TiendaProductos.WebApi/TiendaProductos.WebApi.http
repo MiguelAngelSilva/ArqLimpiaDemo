@@ -1,0 +1,44 @@
+@TiendaProductos.WebApi_HostAddress = http://localhost:5220
+
+GET {{TiendaProductos.WebApi_HostAddress}}/api/productos/019EFF11-31BE-7D26-BB20-A8503A00E700
+Accept: application/json
+
+###
+
+GET {{TiendaProductos.WebApi_HostAddress}}/api/productos/filtrado?nombre=laptop
+Accept: application/json
+
+###
+
+POST {{TiendaProductos.WebApi_HostAddress}}/api/productos/
+Content-Type: application/json
+
+{
+    "nombre": "Laptop ASUS ",
+    "descripcion": "Descripción del producto de prueba",
+    "precio": 59.99,
+    "moneda": "USD",
+    "inventarioInicial": 50
+}
+
+
+###
+
+PUT {{TiendaProductos.WebApi_HostAddress}}/api/productos/019EFF11-31BE-7D26-BB20-A8503A00E700
+content-Type: application/json
+{
+    "nombre": "Producto de prueba",
+    "descripcion": "Descripción del producto de prueba",
+    "precio": 19.99,
+    "moneda": "USD",
+    "activo": false
+}
+
+###
+
+POST {{TiendaProductos.WebApi_HostAddress}}/api/productos/019EFF11-31BE-7D26-BB20-A8503A00E700/inventario
+Content-Type: application/json
+
+{
+    "delta": -4
+}

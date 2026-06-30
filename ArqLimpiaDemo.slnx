@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="TiendaProductos.WebApi/TiendaProductos.WebApi.csproj" Id="3529be9c-84dd-4c65-8e12-b906abb6e10d" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="TiendaProductos.Aplicacion/TiendaProductos.Aplicacion.csproj" />
+    <Project Path="TiendaProductos.Dominio/TiendaProductos.Dominio.csproj" />
+  </Folder>
+  <Folder Name="/Infraestructura/">
+    <Project Path="TiendaProductos.Infraestructura/TiendaProductos.Infraestructura.csproj" />
+  </Folder>
+</Solution>
